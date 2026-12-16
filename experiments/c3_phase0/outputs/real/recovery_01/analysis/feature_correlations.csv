@@ -1,0 +1,17 @@
+scope,feature,n,spearman_rho,p_exploratory,note,p_holm_exploratory
+slow,U_t,200,0.03906848655210659,0.5828281120440899,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+slow,E_t,200,0.027421288006284295,0.6999134156260698,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+slow,distance_m,200,0.014157225696760556,0.8422874398275864,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+slow,same_room,200,0.04930240545344756,0.48812586381096934,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+medium,U_t,200,-0.06370985946164613,0.37011556290900816,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+medium,E_t,200,0.02192357552870969,0.7579759295097481,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+medium,distance_m,200,0.037684395710807554,0.5962605945683068,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+medium,same_room,200,0.017571839366919015,0.8049354854923763,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+fast,U_t,200,-0.02640969097863768,0.7104787833203624,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+fast,E_t,200,-0.00871390586210823,0.9025322436197724,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+fast,distance_m,200,0.11413998390665737,0.10754438446591782,Unadjusted marginal association; repeated forks/episodes dependent.,0.4301775378636713
+fast,same_room,200,-0.0106378709716656,0.8811563758671734,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+pooled,U_t,600,-0.007829868989207785,0.8482162767049125,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+pooled,E_t,600,0.01718010094259281,0.6745013447785979,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+pooled,distance_m,600,0.04508373386302845,0.27020993449934994,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
+pooled,same_room,600,0.030961369758303187,0.44905252239941096,Unadjusted marginal association; repeated forks/episodes dependent.,1.0
